@@ -5,10 +5,7 @@ Published by Blackbird Press
 blackbirdpress.us
 Legal deposit: 2026
 
-All rights reserved. No part of this book may be reproduced,
-stored in a retrieval system or transmitted in any form
-without the prior written permission of the publisher, except for
-brief quotations in reviews or articles.
+This edition is free for Rotary members: any Rotary member may use, modify, transform, publish and sell it. Full terms: [LICENSE.md](../../LICENSE.md).
 
 Printed by Amazon KDP (Kindle Direct Publishing).
 

@@ -11,4 +11,4 @@ The training programmes are in English. The books are in English and French. Eac
 
 This is an independent work. It is not approved, endorsed or sponsored by Rotary International or The Rotary Foundation, and it does not state official positions of RAGCED. Grant rules change: always check My Rotary.
 
-See [LICENSE.md](LICENSE.md).
+**Free for Rotary members:** any Rotary member may use, modify, transform, publish and sell this content, free of charge. See [LICENSE.md](LICENSE.md).

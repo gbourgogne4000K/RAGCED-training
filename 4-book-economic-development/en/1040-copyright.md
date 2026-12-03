@@ -7,10 +7,7 @@ Published by Blackbird Press
 blackbirdpress.us
 contact@blackbirdpress.us
 
-All rights reserved. No part of this book may be reproduced, stored in a
-retrieval system, or transmitted in any form without the prior written
-permission of the publisher, except for brief quotations in reviews or
-articles.
+This edition is free for Rotary members: any Rotary member may use, modify, transform, publish and sell it. Full terms: [LICENSE.md](../../LICENSE.md).
 
 This guide is an independent publication. It is not endorsed by, affiliated with, or published by Rotary International or The Rotary Foundation. The terms "Rotary," "Rotary Club," "Rotarian," "The Rotary Foundation," "Global Grant," and the names of the Rotary Action Groups are trademarks of Rotary International, used here for informational and educational purposes only. All trademarks remain the property of their respective owners.
 

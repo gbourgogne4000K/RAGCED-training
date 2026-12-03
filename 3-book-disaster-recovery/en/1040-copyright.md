@@ -7,10 +7,7 @@ Published by Blackbird Press
 blackbirdpress.us
 contact@blackbirdpress.us
 
-All rights reserved. No part of this book may be reproduced, stored in a
-retrieval system, or transmitted in any form without the prior written
-permission of the publisher, except for brief quotations in reviews or
-articles.
+This edition is free for Rotary members: any Rotary member may use, modify, transform, publish and sell it. Full terms: [LICENSE.md](../../LICENSE.md).
 
 This book is an independent work. It is not approved, endorsed, or
 sponsored by Rotary International or by The Rotary Foundation. "Rotary" and
